@@ -1,5 +1,6 @@
 # Keil MDK 编译产物
 maxchangshi/MDK-ARM/maxchangshi/
+zhengti1/MDK-ARM/zhengti1/
 *.o
 *.d
 *.crf
@@ -12,10 +13,13 @@ maxchangshi/MDK-ARM/maxchangshi/
 *.lnp
 *.build_log*
 *.uvguix.*
+*.iex
 
 # Keil 临时文件
 maxchangshi/MDK-ARM/RTE/
 maxchangshi/MDK-ARM/DebugConfig/
+zhengti1/MDK-ARM/RTE/
+zhengti1/MDK-ARM/DebugConfig/
 *.scvd
 
 # Python
