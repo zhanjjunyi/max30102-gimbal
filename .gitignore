@@ -1,0 +1,28 @@
+# Keil MDK 编译产物
+maxchangshi/MDK-ARM/maxchangshi/
+*.o
+*.d
+*.crf
+*.lst
+*.dep
+*.axf
+*.hex
+*.bin
+*.htm
+*.lnp
+*.build_log*
+*.uvguix.*
+
+# Keil 临时文件
+maxchangshi/MDK-ARM/RTE/
+maxchangshi/MDK-ARM/DebugConfig/
+*.scvd
+
+# Python
+__pycache__/
+*.pyc
+
+# 系统文件
+desktop.ini
+Thumbs.db
+~$*
