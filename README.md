@@ -4,6 +4,7 @@
 ![Toolchain](https://img.shields.io/badge/toolchain-CubeMX%20%2B%20Keil%20MDK-orange)
 ![Status](https://img.shields.io/badge/status-research%20prototype-yellow)
 ![Language](https://img.shields.io/badge/language-C-green)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 > **⚠️ 免责声明 —— 仅用于研究与教学原型。** 本项目**不是医疗器械**，未经临床验证，未对照参考血氧仪校准，也未通过任何监管机构（FDA、CE/MDR、NMPA 等）的认证。**不得**用于诊断、治疗、患者监护或任何影响人体健康的决策。固件输出的 SpO2 与心率值仅为工程估算，**精度未经验证、无可供声明的误差限**。作者不对超出台架实验范围的任何使用承担法律责任。详见 [医疗安全说明](#医疗安全说明)。
 
@@ -146,6 +147,12 @@ cd max30102-gimbal
 - [ ] 更换屏蔽探针线缆，减少运动伪影
 - [ ] 发布示波器截图与实测数据
 - [ ] DMA 驱动采样与低功耗模式
+
+## 许可证
+
+本项目的应用代码采用 **MIT License** 授权，详见 [`LICENSE`](LICENSE)。
+
+`Drivers/` 目录下的 STM32 HAL / CMSIS 代码版权归 STMicroelectronics 所有，遵循其各自的许可协议；`GitHob/` 目录下的 MAX30102 参考驱动遵循其原作者的许可协议。
 
 ## 致谢
 
